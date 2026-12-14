@@ -35,4 +35,4 @@ The package includes exported model artifacts and outputs but omits original CT/
 
 ## Release rule
 
-Only send figures in `Figures/`. Do not describe the project as clinically validated.
+ figures in `Figures/`. the project is not clinically validated.
