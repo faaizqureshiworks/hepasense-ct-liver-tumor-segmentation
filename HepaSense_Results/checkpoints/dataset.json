@@ -1,0 +1,17 @@
+{
+  "channel_names": {
+    "0": "CT"
+  },
+  "labels": {
+    "background": 0,
+    "liver": 1,
+    "tumor": 2
+  },
+  "numTraining": 118,
+  "file_ending": ".nii.gz",
+  "licence": "CC BY-NC 4.0",
+  "converted_by": "Ramsha Basheer, Faaiz Ali Qureshi, Bisma Ansari",
+  "name": "LiTS_HepaSense",
+  "reference": "lits-dataset-liver-and-tumor-segmentation-256x256",
+  "description": "LiTS liver+tumor segmentation — HepaSense FYP (PNG->NIfTI)"
+}
